@@ -37,4 +37,5 @@ An interactive, 3-page Power BI dashboard analyzing the Indian tech hiring lands
 ## How to View Locally
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+git clone https://github.com/varu91490-ui/job_analysis_project.git
+

@@ -1,0 +1,249 @@
+survey_skill_name,seeker_count,total_respondents,supply_pct
+Stack Overflow,1601,2125,75.34
+GitHub,1476,2125,69.46
+Visual Studio Code,1407,2125,66.21
+JavaScript,1391,2125,65.46
+YouTube,1328,2125,62.49
+HTML/CSS,1241,2125,58.4
+"GitHub (public projects, not private repos)",1180,2125,55.53
+Python,1160,2125,54.59
+SQL,1111,2125,52.28
+Reddit,1063,2125,50.02
+LinkedIn,1033,2125,48.61
+MySQL,945,2125,44.47
+openAI GPT (chatbot models),912,2125,42.92
+Node.js,889,2125,41.84
+React,886,2125,41.69
+Docker,863,2125,40.61
+Medium,856,2125,40.28
+Stack Exchange,846,2125,39.81
+PostgreSQL,839,2125,39.48
+TypeScript,827,2125,38.92
+npm,785,2125,36.94
+Java,776,2125,36.52
+Jira,745,2125,35.06
+Amazon Web Services (AWS),741,2125,34.87
+MongoDB,732,2125,34.45
+Discord,678,2125,31.91
+Bash/Shell (all shells),650,2125,30.59
+Google Gemini,594,2125,27.95
+Pip,573,2125,26.96
+Express,559,2125,26.31
+Gemini (Flash general purpose models),537,2125,25.27
+C++,534,2125,25.13
+C,522,2125,24.56
+GitLab,515,2125,24.24
+SQLite,504,2125,23.72
+IntelliJ IDEA,502,2125,23.62
+Notepad++,493,2125,23.2
+X,492,2125,23.15
+Visual Studio,475,2125,22.35
+Next.js,475,2125,22.35
+Google Cloud,462,2125,21.74
+Redis,457,2125,21.51
+Anthropic: Claude Sonnet,456,2125,21.46
+Cursor,428,2125,20.14
+Markdown File,426,2125,20.05
+Confluence,416,2125,19.58
+Android Studio,399,2125,18.78
+Microsoft SQL Server,396,2125,18.64
+Dev.to,395,2125,18.59
+Large Language Model,384,2125,18.07
+openAI Reasoning models,383,2125,18.02
+jQuery,382,2125,17.98
+Tailwind CSS 4,382,2125,17.98
+DeepSeek (R- Reasoning models),381,2125,17.93
+Vite,378,2125,17.79
+Angular,366,2125,17.22
+Notion,362,2125,17.04
+FastAPI,359,2125,16.89
+Firebase,358,2125,16.85
+Kubernetes,349,2125,16.42
+Gemini (Pro Reasoning models),349,2125,16.42
+Microsoft Azure,344,2125,16.19
+Jupyter Notebook/JupyterLab,339,2125,15.95
+PHP,338,2125,15.91
+C#,335,2125,15.76
+Flask,335,2125,15.76
+Vim,331,2125,15.58
+PyCharm,329,2125,15.48
+openAI Image generating models,324,2125,15.25
+PowerShell,317,2125,14.92
+Google Workspace,307,2125,14.45
+Google Colab,305,2125,14.35
+Hacker News,302,2125,14.21
+Go,301,2125,14.16
+"Slack (public channels, not work)",297,2125,13.98
+Spring Boot,296,2125,13.93
+Django,292,2125,13.74
+Vercel,285,2125,13.41
+Maven (build tool),269,2125,12.66
+Azure Devops,268,2125,12.61
+Yarn,264,2125,12.42
+Sublime Text,263,2125,12.38
+Homebrew,261,2125,12.28
+Cloudflare,255,2125,12.0
+Ollama,248,2125,11.67
+Elasticsearch,246,2125,11.58
+Kaggle,236,2125,11.11
+X Grok models,236,2125,11.11
+DeepSeek (V- General purpose models),233,2125,10.96
+MariaDB,232,2125,10.92
+Gradle,231,2125,10.87
+Dart,230,2125,10.82
+Kotlin,228,2125,10.73
+Webpack,226,2125,10.64
+Meta Llama (all models),225,2125,10.59
+Eclipse,224,2125,10.54
+RAG,223,2125,10.49
+Obsidian,221,2125,10.4
+pnpm,212,2125,9.98
+WordPress,211,2125,9.93
+Shadcn/ui,211,2125,9.93
+Oracle,209,2125,9.84
+ASP.NET Core,199,2125,9.36
+Neovim,196,2125,9.22
+Supabase,192,2125,9.04
+Cloud Firestore,192,2125,9.04
+AngularJS,191,2125,8.99
+Dynamodb,181,2125,8.52
+APT,180,2125,8.47
+Vue.js,180,2125,8.47
+Claude Code,180,2125,8.47
+Trello,178,2125,8.38
+Nano,178,2125,8.38
+ASP.NET,177,2125,8.33
+Netlify,172,2125,8.09
+Terraform,171,2125,8.05
+Firebase Realtime Database,169,2125,7.95
+Make,168,2125,7.91
+Rust,162,2125,7.62
+Perplexity Sonar models,161,2125,7.58
+Digital Ocean,156,2125,7.34
+Substack,156,2125,7.34
+NuGet,149,2125,7.01
+Pydantic,148,2125,6.96
+Xcode,147,2125,6.92
+.NET 8 or higher,144,2125,6.78
+Chocolatey,138,2125,6.49
+Laravel,138,2125,6.49
+NestJS,134,2125,6.31
+Miro,132,2125,6.21
+Cargo,131,2125,6.16
+Company-sponsored forums,130,2125,6.12
+Windsurf,128,2125,6.02
+hostinger,123,2125,5.79
+Prometheus,119,2125,5.6
+Zed,117,2125,5.51
+uv,117,2125,5.51
+Twitch,110,2125,5.18
+BigQuery,110,2125,5.18
+Mistral AI models,108,2125,5.08
+Lovable.dev,108,2125,5.08
+c++23,106,2125,4.99
+Composer,106,2125,4.99
+Bolt,105,2125,4.94
+WebStorm,104,2125,4.89
+Assembly,103,2125,4.85
+Clickup,102,2125,4.8
+VSCodium,102,2125,4.8
+Heroku,102,2125,4.8
+Pacman,101,2125,4.75
+Ansible,99,2125,4.66
+LangGraph,99,2125,4.66
+Podman,98,2125,4.61
+Wikis,95,2125,4.47
+Lua,95,2125,4.47
+Poetry,94,2125,4.42
+Amazon Bedrock,93,2125,4.38
+MATLAB,90,2125,4.24
+Swift,86,2125,4.05
+Bun,85,2125,4.0
+Lucid (includes Lucidchart),84,2125,3.95
+Hashnode,82,2125,3.86
+Datadog,79,2125,3.72
+Cosmos DB,78,2125,3.67
+Visual Basic (.Net),78,2125,3.67
+Stack Overflow for Teams,77,2125,3.62
+MSBuild,77,2125,3.62
+Svelte,76,2125,3.58
+R,76,2125,3.58
+Cassandra,75,2125,3.53
+H2,75,2125,3.53
+Asana,74,2125,3.48
+Bluesky,73,2125,3.44
+Groovy,72,2125,3.39
+Splunk,72,2125,3.39
+Microsoft Phi-4 models,65,2125,3.06
+Databricks SQL,65,2125,3.06
+Ruby,64,2125,3.01
+Alibaba Cloud Qwen models,62,2125,2.92
+Neo4J,60,2125,2.82
+Railway,55,2125,2.59
+Snowflake,54,2125,2.54
+Astro,53,2125,2.49
+PhpStorm,53,2125,2.49
+VBA,50,2125,2.35
+Nuxt.js,50,2125,2.35
+Microsoft Access,50,2125,2.35
+Cline and/or Roo,49,2125,2.31
+Linear,48,2125,2.26
+Deno,48,2125,2.26
+Microsoft Planner,46,2125,2.16
+Fastify,44,2125,2.07
+Ruby on Rails,43,2125,2.02
+New Relic,43,2125,2.02
+Scala,43,2125,2.02
+Ada,42,2125,1.98
+Airtable,41,2125,1.93
+Perl,39,2125,1.84
+Ninja,39,2125,1.84
+Microsoft Fabric,39,2125,1.84
+Doxygen,39,2125,1.84
+Rider,39,2125,1.84
+DuckDB,39,2125,1.84
+Amazon Titan models,37,2125,1.74
+MicroPython,35,2125,1.65
+Blazor,35,2125,1.65
+Amazon Redshift,35,2125,1.65
+Trae,34,2125,1.6
+Clickhouse,32,2125,1.51
+Monday.com,32,2125,1.51
+Valkey,31,2125,1.46
+IBM Cloud,31,2125,1.46
+Aider,30,2125,1.41
+Drupal,29,2125,1.36
+Coda,29,2125,1.36
+RustRover,29,2125,1.36
+IBM DB2,28,2125,1.32
+Axum,27,2125,1.27
+Odoo,27,2125,1.27
+Polars,27,2125,1.27
+GDScript,26,2125,1.22
+Redmine,25,2125,1.18
+SwiftData,23,2125,1.08
+InfluxDB,22,2125,1.04
+Elixir,22,2125,1.04
+YouTrack,20,2125,0.94
+Ultralytics,20,2125,0.94
+Cockroachdb,19,2125,0.89
+Symfony,18,2125,0.85
+Prolog,17,2125,0.8
+Zig,17,2125,0.8
+COBOL,17,2125,0.8
+Lisp,15,2125,0.71
+Delphi,15,2125,0.71
+Phoenix,15,2125,0.71
+Cohere: Command A,15,2125,0.71
+Fortran,13,2125,0.61
+Reka (Flash 3 or other Reka models),12,2125,0.56
+OCaml,11,2125,0.52
+Pocketbase,10,2125,0.47
+F#,10,2125,0.47
+Yandex Cloud,9,2125,0.42
+Datomic,9,2125,0.42
+visionOS,9,2125,0.42
+Erlang,8,2125,0.38
+Mojo,7,2125,0.33
+Delphi 12+ Athens,6,2125,0.28
+Gleam,6,2125,0.28
